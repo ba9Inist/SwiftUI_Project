@@ -12,6 +12,13 @@
 		BF6F74912E40DFFA004776EA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF6F74902E40DFFA004776EA /* Assets.xcassets */; };
 		BF6F74942E40DFFA004776EA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF6F74932E40DFFA004776EA /* Preview Assets.xcassets */; };
 		BF6F749B2E40E03B004776EA /* post.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F749A2E40E03B004776EA /* post.swift */; };
+		BF6F749F2E40E906004776EA /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F749E2E40E906004776EA /* InfoView.swift */; };
+		BF6F74A12E40E9C9004776EA /* infoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74A02E40E9C9004776EA /* infoRow.swift */; };
+		BF6F74A32E40EA22004776EA /* InfoDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74A22E40EA22004776EA /* InfoDetails.swift */; };
+		BF6F74A52E5460AD004776EA /* HelloView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74A42E5460AD004776EA /* HelloView.swift */; };
+		BF6F74A72E5460F1004776EA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74A62E5460F1004776EA /* SettingsView.swift */; };
+		BF6F74A92E56EC41004776EA /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74A82E56EC41004776EA /* SettingsManager.swift */; };
+		BF6F74AB2E56EC6F004776EA /* SettingsDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6F74AA2E56EC6F004776EA /* SettingsDefaults.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,6 +28,13 @@
 		BF6F74902E40DFFA004776EA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BF6F74932E40DFFA004776EA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		BF6F749A2E40E03B004776EA /* post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = post.swift; sourceTree = "<group>"; };
+		BF6F749E2E40E906004776EA /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
+		BF6F74A02E40E9C9004776EA /* infoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = infoRow.swift; sourceTree = "<group>"; };
+		BF6F74A22E40EA22004776EA /* InfoDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoDetails.swift; sourceTree = "<group>"; };
+		BF6F74A42E5460AD004776EA /* HelloView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelloView.swift; sourceTree = "<group>"; };
+		BF6F74A62E5460F1004776EA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BF6F74A82E56EC41004776EA /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		BF6F74AA2E56EC6F004776EA /* SettingsDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsDefaults.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,9 +69,14 @@
 			children = (
 				BF6F748C2E40DFF9004776EA /* SwiftUI_ProjectApp.swift */,
 				BF6F748E2E40DFF9004776EA /* ContentView.swift */,
+				BF6F74AC2E56EE53004776EA /* SettingsModule */,
+				BF6F74A42E5460AD004776EA /* HelloView.swift */,
 				BF6F74902E40DFFA004776EA /* Assets.xcassets */,
 				BF6F74922E40DFFA004776EA /* Preview Content */,
 				BF6F749A2E40E03B004776EA /* post.swift */,
+				BF6F749E2E40E906004776EA /* InfoView.swift */,
+				BF6F74A22E40EA22004776EA /* InfoDetails.swift */,
+				BF6F74A02E40E9C9004776EA /* infoRow.swift */,
 			);
 			path = SwiftUI_Project;
 			sourceTree = "<group>";
@@ -68,6 +87,16 @@
 				BF6F74932E40DFFA004776EA /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BF6F74AC2E56EE53004776EA /* SettingsModule */ = {
+			isa = PBXGroup;
+			children = (
+				BF6F74A62E5460F1004776EA /* SettingsView.swift */,
+				BF6F74A82E56EC41004776EA /* SettingsManager.swift */,
+				BF6F74AA2E56EC6F004776EA /* SettingsDefaults.swift */,
+			);
+			path = SettingsModule;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,9 +169,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF6F74A12E40E9C9004776EA /* infoRow.swift in Sources */,
+				BF6F74A72E5460F1004776EA /* SettingsView.swift in Sources */,
+				BF6F74AB2E56EC6F004776EA /* SettingsDefaults.swift in Sources */,
 				BF6F749B2E40E03B004776EA /* post.swift in Sources */,
 				BF6F748F2E40DFF9004776EA /* ContentView.swift in Sources */,
+				BF6F749F2E40E906004776EA /* InfoView.swift in Sources */,
+				BF6F74A32E40EA22004776EA /* InfoDetails.swift in Sources */,
+				BF6F74A52E5460AD004776EA /* HelloView.swift in Sources */,
 				BF6F748D2E40DFF9004776EA /* SwiftUI_ProjectApp.swift in Sources */,
+				BF6F74A92E56EC41004776EA /* SettingsManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
