@@ -8,10 +8,13 @@
 import SwiftUI
 
 @main
-struct SwiftUI_ProjectApp: App {
+struct MoviesApp: App {
+    
+    @ObservedObject var settingsManager = SettingsManager()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(settings: settingsManager)
         }
     }
 }
